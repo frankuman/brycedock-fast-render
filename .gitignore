@@ -1,0 +1,11 @@
+.state/
+__pycache__/
+*.dll
+*.exe
+*.br3
+*.iso
+*.png
+*.bmp
+.env
+
+render.local.json
